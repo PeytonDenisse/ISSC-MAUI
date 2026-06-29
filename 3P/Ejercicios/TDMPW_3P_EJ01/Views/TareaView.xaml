@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm= "clr-namespace:TDMPW_3P_EJ01.ViewModels"
+             x:Class="TDMPW_3P_EJ01.Views.TareaView"
+             Title="TareaView">
+    <ContentPage.BindingContext>
+        <vm:TareasViewModel />
+    </ContentPage.BindingContext>
+
+    <VerticalStackLayout>
+        <Entry Placeholder="Nueva Tarea"
+            Text="{Binding NuevaTarea}"/>
+        <Button Text="Agregar Tarea"
+            Command="{Binding AgregarTareaCommand}"/>
+
+        <CollectionView ItemsSource="{Binding Tareas}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                   <SwipeView>
+                        <SwipeView.RightItems>
+                            <SwipeItems>
+                                 <SwipeItem 
+                                Text="Completar"
+                                Command="{Binding MarcarCompletadaCommand, Source={RelativeSource AncestorType={x:Type vm:TareasViewModel}}}"
+                                CommandParameter="{Binding}"
+                                BackgroundColor="LightGreen"/>
+                            </SwipeItems>
+                        </SwipeView.RightItems>
+                            <Grid Padding="10">
+                                <HorizontalStackLayout Spacing="80">
+                                    <Label Text="{Binding Descripcion}"
+                                    VerticalOptions="Center"/>
+                                    <Label Text="{Binding Completada,Converter={StaticResource BoolToStringConverter}}"
+                                    HorizontalOptions="Center"
+                                    VerticalOptions="Center"/>
+                                    <Button Text="Completar"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center"
+                                        Command="{Binding MarcarCompletadaCommand, Source={RelativeSource AncestorType={x:Type vm:TareasViewModel}}}"
+                                        CommandParameter="{Binding}"
+                                        BackgroundColor="LightGreen"/>
+
+                                </HorizontalStackLayout>
+                                 
+                            </Grid>
+                   </SwipeView>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+           
+    
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_P03.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Frame
+                Padding="10"
+                CornerRadius="10"
+                HasShadow="True"
+             
+                Margin="50"
+                HorizontalOptions="FillAndExpand"
+                VerticalOptions="FillAndExpand"
+                WidthRequest="600"
+                HeightRequest="400">
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/> 
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/> 
+                        <RowDefinition Height="*"/> 
+                    </Grid.RowDefinitions>
+
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/> 
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/> 
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/> 
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label
+                        x:Name="label1"
+                        Text="0"
+                        Grid.Column="1"
+                        Grid.Row="0"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Center"/>
+
+
+                    <Slider
+                        Grid.Row="2"
+                        Grid.Column="1"
+                        Minimum="0"
+                        Maximum="10"
+                        Value="0"
+                        WidthRequest="200"
+                        x:Name="sld1l"
+                        ThumbColor="red"
+                        MinimumTrackColor="Blue"
+                       
+                        Rotation="270"
+                     
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center" /> 
+
+                      <Label
+                        x:Name="label2"
+                        Text="0"
+                        Grid.Column="3"
+                        Grid.Row="0"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Center"/>
+
+
+                    <Slider
+                        Grid.Row="2"
+                        Grid.Column="3"
+                        Minimum="0"
+                        Maximum="30"
+                        Value="0"
+                        WidthRequest="200"
+                        x:Name="sld2"
+                        ThumbColor="red"
+                        MinimumTrackColor="Blue"
+                        MaximumTrackColor="Red"
+                        Rotation="270"
+                       
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center" /> 
+
+                      <Label
+                        x:Name="label3"
+                        Text="0"
+                        Grid.Column="5"
+                        Grid.Row="0"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Center"/>
+
+
+                    <Slider
+                        Grid.Row="2"
+                        Grid.Column="5"
+                        Minimum="0"
+                        Maximum="50"
+                        Value="0"
+                        WidthRequest="200"
+                        x:Name="sld3"
+                        ThumbColor="red"
+                        MinimumTrackColor="Blue"
+                        MaximumTrackColor="Red"
+                        Rotation="270"
+                      
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center" /> 
+
+                
+                <Button
+                    x:Name="btn1"
+                    Grid.Column="2"
+                    Grid.Row="4"
+                    WidthRequest="100"
+                    HeightRequest="30"
+                    Text="Click"
+                    Clicked="Push" />
+
+                <Button
+                    x:Name="btn2"
+                    Grid.Column="4"
+                    Grid.Row="4"
+                    WidthRequest="100"
+                    HeightRequest="30"
+                    Text="Click"
+                    IsEnabled="False"
+                    Clicked="Push" />
+                    
+
+
+
+                </Grid>
+            </Frame>
+
+             <Label
+                x:Name="victoryLabel"
+                Text="HAZ GANADO"
+                FontSize="24"
+                HorizontalOptions="Center"
+                IsVisible="False" />
+
+            <Button
+                x:Name="btnReset"
+                Text="Reiniciar"
+                Grid.Column="2"
+                Grid.Row="5"
+                WidthRequest="100"
+                HeightRequest="30"
+                Clicked="Reset"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

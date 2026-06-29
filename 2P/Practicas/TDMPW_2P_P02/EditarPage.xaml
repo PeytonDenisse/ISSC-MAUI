@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_P02.EditarPage"
+             Title="EditarPage">
+    
+    <ScrollView>
+          <Frame CornerRadius="20"
+               BorderColor="Magenta"
+               HasShadow="False"
+               Margin="20"
+               HorizontalOptions="FillAndExpand"
+               VerticalOptions="FillAndExpand">
+            
+            <StackLayout>
+                <Label x:Name="lblHobbie" Text="HOBBIE" 
+                       FontSize="Large" 
+                       HorizontalOptions="Center" 
+                       TextColor="White"/>
+                <Switch x:Name="interruptorHobbie" 
+                        HorizontalOptions="End"
+                        Toggled="InterruptorCambiado" />
+
+                <StackLayout 
+                    Orientation="Horizontal" 
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center">
+                    <Button Text="-" 
+                        Clicked="DecrementarStepper"
+                        Margin="5"/>
+                    <Label x:Name="lblValor" Text="5" 
+                           FontSize="Large" 
+                           HorizontalOptions="Center"
+                           TextColor="White"/>
+                    <Button Text="+" 
+                        Clicked="IncrementarStepper"
+                        VerticalOptions="Center"
+                        Margin="5"/>
+                </StackLayout>
+                <Slider x:Name="deslizador" 
+                        Minimum="0" Maximum="10" 
+                        Value="5" 
+                        ValueChanged="DeslizadorCambiado"
+                        HorizontalOptions="FillAndExpand"/>
+                <Entry x:Name="entradaHobbie" 
+                       Placeholder="Ingrese nombre de hobbie" 
+                       Completed="HobbieIngresado"
+                       HorizontalOptions="Center" />
+            </StackLayout>
+        </Frame>
+    </ScrollView>
+</ContentPage>

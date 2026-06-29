@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_1P_EJ02.MainPage">
+
+    <Grid>
+        <Grid.RowDefinitions>
+        <!-- aqui toma el 20% del total de la pantalla -->
+        <RowDefinition Height="2*"/>
+        <!-- aqui toma el resto del total de la pantalla -->
+        <RowDefinition Height="*"/>
+        <!-- aqui toma solo las undidades asignadas del total de la pantalla -->
+        <RowDefinition Height="100"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+        <!--aqui el espacio lo divide en dos columnas si no definimos el espacio  -->
+        <ColumnDefinition/>
+        <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <!-- si no se le da cordenadas las coloca en 0,0 -->
+        <BoxView Color="Green"/>
+        <Label Text="R 0, C O"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+        />
+         <!-- columna 1 rrow 0 -->
+        <BoxView Color="AliceBlue"
+            Grid.Column="1" 
+        />
+        <Label Text="R 0, C1"
+            Grid.Column="1"
+             HorizontalOptions="Center"
+            VerticalOptions="Center"
+        />
+
+        <BoxView Color="Teal"
+            Grid.Row="1"/>
+            <Label Text="R 1, C 0"
+             HorizontalOptions="Center"
+            VerticalOptions="Center"/>
+        
+        <BoxView Color="Purple"
+            Grid.Column="1" 
+            Grid.Row="1"/>
+
+        <Label Text="R 1, C 1"
+        HorizontalOptions="Center"
+        VerticalOptions="Center"/>
+
+        <BoxView Color="Yellow"
+            Grid.Row="2"
+            Grid.ColumnSpan="2"/>
+
+        <Label Text="R 2, C 0"
+            Grid.ColumnSpan="2"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+        />
+      
+
+    </Grid>
+
+</ContentPage>

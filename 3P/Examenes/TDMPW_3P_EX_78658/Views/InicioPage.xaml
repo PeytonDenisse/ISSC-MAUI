@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="TDMPW_3P_EX_78658.Views.InicioPage">
+
+    <!-- Fondo con un degradado de negro a azul oscuro -->
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#000000" Offset="0.0" />
+            <GradientStop Color="#003366" Offset="1.0" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <!-- Contenedor principal con espaciado y alineación centrada -->
+    <StackLayout Padding="40" Spacing="20" VerticalOptions="CenterAndExpand">
+
+        <!-- Texto breve de bienvenida -->
+        <Label Text="BIENVENIDO DE NUEVO!"
+               HorizontalOptions="Center" 
+               FontFamily="RedHands"
+               FontSize="32"
+               FontAttributes="Bold"
+               TextColor="#D3D3D3"
+               VerticalOptions="CenterAndExpand"
+               Padding="10, 0" />
+
+        <!-- Título principal -->
+        <Label Text="Calculemos tus Calificaciones"
+               HorizontalOptions="Center" 
+               FontSize="24" 
+               FontAttributes="Bold"
+               TextColor="#FFFFFF" 
+               VerticalOptions="CenterAndExpand"
+               Padding="10, 0"/>
+
+        <!-- Imagen  -->
+        <Frame HasShadow="True" BorderColor="White" BackgroundColor="Transparent" Padding="0" 
+               HorizontalOptions="Center" WidthRequest="120" HeightRequest="120" CornerRadius="60">
+            <Image Source="snoopy.jpg" Aspect="AspectFill" HorizontalOptions="Center" />
+        </Frame>
+
+    
+        <Button Text="¿Estas Listo?"
+                BackgroundColor="#003366"
+                TextColor="White"
+                FontSize="18"
+                Padding="10"
+                HorizontalOptions="Center"
+                VerticalOptions="CenterAndExpand"
+                WidthRequest="200" />
+
+        <Label Text="Comienza calculando tu promedio y gestionando tus materias."
+               HorizontalOptions="Center" 
+               FontSize="16" 
+               TextColor="#D3D3D3"
+               VerticalOptions="CenterAndExpand"
+               Padding="0, 10"/>
+        
+    </StackLayout>
+
+</ContentPage>

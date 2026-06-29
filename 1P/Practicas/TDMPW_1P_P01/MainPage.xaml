@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_1P_P01.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <!-- Esta es la imagen -->
+            <Image
+                Source="termometro.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="imagen de termometro" />
+             <!-- titulo  -->
+            <Label
+                Text="Temperature Calculator"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+             <!-- subtitulo -->
+            <Label
+                Text="¿Qué desea convertir?"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
+
+            <Entry
+            x:Name="temperaturaC"
+                Placeholder="Ingrese temperatura en °C"
+                HorizontalOptions="Center"
+                WidthRequest="200"
+                Keyboard="Numeric" />
+
+             <!-- Botton -->
+             
+        <HorizontalStackLayout
+            HorizontalOptions="Center"
+            Spacing="10"> <!-- espacio entre botones -->
+        
+            <Button Text="K"
+            Clicked="convertirK"
+            HorizontalOptions="Center" />
+    <Button Text="°F"
+            Clicked="convertirF"
+            HorizontalOptions="Center" />
+        
+    </HorizontalStackLayout>
+        </VerticalStackLayout>
+
+      
+
+    </ScrollView>
+
+</ContentPage>

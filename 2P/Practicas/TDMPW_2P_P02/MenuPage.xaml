@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:TDMPW_2P_P02"
+             x:Class="TDMPW_2P_P02.MenuPage"
+             Title="MenuPage">
+    <TabbedPage.Children>
+        <local:MainPage Title="Home" IconImageSource="user.png"/>
+        <local:HobbiPage Title="Hibbies" IconImageSource="ball.png"/>
+        <local:EditarPage Title="Edit" IconImageSource="edit.png"/>
+    </TabbedPage.Children>
+</TabbedPage>

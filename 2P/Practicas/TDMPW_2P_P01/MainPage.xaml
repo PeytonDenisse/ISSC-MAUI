@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_P01.MainPage">
+
+    <ScrollView>
+      
+
+
+            <Frame CornerRadius="15"
+                BorderColor="DarkTurquoise"
+                HasShadow="True"
+                Padding="10"
+                Margin="10">
+              <StackLayout Spacing="10">
+                 <Image
+                    Source="tron.png"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    HeightRequest="300"
+                    WidthRequest="300"
+                    Margin="5"
+            >
+                <Image.Clip>
+                    <EllipseGeometry Center="150,100"
+                    RadiusX="120"
+                    RadiusY="120"/>
+                </Image.Clip>
+            </Image>
+
+                <Label Text="TRON Legacy"
+                    HorizontalOptions="Center"
+                    FontSize="Large"
+                    FontAttributes="Bold"/>
+                <BoxView Color="DarkTurquoise"
+                    HeightRequest="2"/>
+                <Label Text="Cuando Sam Flynn, un experto programador de 27 años, investiga la desaparición de su padre, se encuentra un mundo paralelo donde su padre ha vivido durante 25 años. Padre e hijo emprenden un viaje a vida o muerte a través de un universo cibernético"
+                    FontSize="Small"
+                    VerticalTextAlignment="Center"
+                    HorizontalTextAlignment="Center"
+                    />
+              </StackLayout>
+                    
+
+               
+            </Frame>
+      
+    </ScrollView>
+
+</ContentPage>

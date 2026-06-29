@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_EX_78658.ComboPage"
+             Title="ComboPage">
+       <ScrollView>
+        <Grid Padding="20" 
+              RowDefinitions="Auto, Auto, Auto, Auto, Auto, *"
+              ColumnDefinitions="*, *">
+
+            <!-- Imagen  -->
+            <Image x:Name="Imagen" Source="mix.webp" 
+                   Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" 
+                   HeightRequest="500" 
+                   HorizontalOptions="Center" 
+                   Margin="0,0,0,20" /> 
+
+            <!-- Título -->
+            <Label x:Name="TituloLabel" Text="Maxicombo Mix" 
+                   FontSize="Large" 
+                   TextColor="White"
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Start" 
+                   VerticalOptions="Center"
+                   Grid.Row="1" 
+                   Grid.Column="0"
+                   Margin="0,0,0,10" /> 
+
+            <!-- PrecioTotal -->
+            <Label x:Name="PrecioLabel" 
+                   Text="$365.00" 
+                   FontSize="Medium" 
+                   FontAttributes="Bold" 
+                   TextColor="#FF0CF700" 
+                   HorizontalOptions="End"
+                   VerticalOptions="Center"
+                   Grid.Row="1" 
+                   Grid.Column="1"
+                   Margin="0,0,0,10" /> 
+
+            <!-- Descripción -->
+            <Label x:Name="DescripcionLabel" 
+                   Text="1 palomitas para llevar (285 gr), 2 refrescos jumbo (1.2 ltr), 1 nachos clásicos chicos (120 gr), 1 hot dog tradicional y dulces (100 gr)."
+                   FontSize="Small" 
+                   HorizontalTextAlignment="Start" 
+                   TextColor="Gray"
+                   Grid.Row="2" 
+                   Grid.Column="0"
+                   Grid.ColumnSpan="2"
+                   Margin="0,0,0,20" /> 
+
+            <!-- Cantidad y Stepper -->
+            <Label Text="Cantidad:" VerticalOptions="Center" Grid.Row="3" Grid.Column="0" Margin="0,0,0,10"  FontAttributes="Bold"/>
+
+            <StackLayout Grid.Row="3" Grid.Column="1" Orientation="Horizontal" HorizontalOptions="End" Margin="0,0,0,20"> 
+                <Label x:Name="CantidadLabel" Text="1" VerticalOptions="Center" />
+                <Stepper x:Name="QuantityStepper" 
+                         Minimum="1" 
+                         Maximum="10" 
+                         Increment="1" 
+                         Value="1" 
+                         ValueChanged="OnStepperValueChanged" />
+                <Button Text="Pagar" 
+                        Margin="10"
+                        BackgroundColor="#DA1B9B9B" 
+                        TextColor="White" 
+                        Clicked="OnCheckoutClicked" 
+                        Padding="10" 
+                        VerticalOptions="Center"/>
+            </StackLayout>
+            <StackLayout Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Spacing="20" Margin="0,20,0,0"> 
+                <!-- Opción Maxicombo -->
+                <Button Text="Maxicombo" 
+                        BackgroundColor="#DABE7318" 
+                        TextColor="Black" 
+                        Clicked="OnMaxicomboClicked" 
+                        Padding="10" 
+                        VerticalOptions="FillAndExpand"/>
+
+                <!-- Opción Mix -->
+                <Button Text="Mix" 
+                        BackgroundColor="#DABE7318" 
+                        TextColor="Black" 
+                        Clicked="OnMixClicked" 
+                        Padding="10" 
+                        VerticalOptions="FillAndExpand"/>
+
+                <!-- Opción Hot Dog -->
+                <Button Text="Hot Dog" 
+                        BackgroundColor="#DABE7318" 
+                        TextColor="Black" 
+                        Clicked="OnHotDogClicked" 
+                        Padding="10" 
+                        VerticalOptions="FillAndExpand"/>
+            </StackLayout>
+        </Grid>
+    </ScrollView>
+</ContentPage>

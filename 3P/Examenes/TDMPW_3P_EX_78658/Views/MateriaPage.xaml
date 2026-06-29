@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_3P_EX_78658.Views.MateriaPage">
+
+    <!-- Fondo con un degradado de azules más oscuro -->
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#1E3A8A" Offset="0.0"/>
+            <GradientStop Color="#3B82F6" Offset="0.6"/>
+            <GradientStop Color="#1D4ED8" Offset="1.0"/>
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <Grid Padding="30" RowDefinitions="Auto,Auto,Auto,Auto,Auto,*,Auto,Auto" ColumnDefinitions="Auto,*,Auto">
+
+        <!-- Título de la página -->
+        <Label Text="Registrar Materia"
+               HorizontalOptions="Center" 
+               FontSize="Title"
+               FontFamily="RedHands"
+               FontAttributes="Bold"
+               TextColor="White" 
+               Grid.Row="0"
+               Grid.Column="0"
+               Grid.ColumnSpan="3"/>
+
+        <!--  materia -->
+        <Label Text="Nombre de la Materia" VerticalOptions="Center" TextColor="White" Grid.Row="1" Grid.Column="0"/>
+        <Entry x:Name="MateriaEntry" Placeholder="Ingresa el nombre" HorizontalOptions="FillAndExpand" Grid.Row="1" Grid.Column="1" HeightRequest="40" Margin="10"/>
+
+        <!--  primer parcial -->
+        <Label Text="Primer Parcial" VerticalOptions="Center" TextColor="White" Grid.Row="2" Grid.Column="0"/>
+        <Entry x:Name="PrimerParcialEntry" Keyboard="Numeric" Placeholder="0-10" HorizontalOptions="FillAndExpand" Grid.Row="2" Grid.Column="1" HeightRequest="40" Margin="10"/>
+
+        <!-- segundo parcial -->
+        <Label Text="Segundo Parcial" VerticalOptions="Center" TextColor="White" Grid.Row="3" Grid.Column="0"/>
+        <Entry x:Name="SegundoParcialEntry" Keyboard="Numeric" Placeholder="0-10" HorizontalOptions="FillAndExpand" Grid.Row="3" Grid.Column="1" HeightRequest="40" Margin="10"/>
+        <Label Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="3" HeightRequest="30"/>
+
+        <Grid Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="3" ColumnDefinitions="*,*,*">
+            <!-- Botón de guardar  -->
+            <Button Text="Guardar Materia"
+                    Clicked="OnGuardarMateriaButtonClicked" 
+                    HorizontalOptions="FillAndExpand" 
+                    BackgroundColor="#4CAF50"  
+                    TextColor="White"
+                    CornerRadius="20" 
+                    Padding="10" 
+                    HeightRequest="45"
+                    WidthRequest="150"
+                    Grid.Column="0" />
+
+            <!-- Botón de actualizar  -->
+            <Button Text="Actualizar Materia"
+                    Clicked="OnActualizarMateriaButtonClicked"
+                    IsEnabled="False" 
+                    x:Name="ActualizarButton" 
+                    HorizontalOptions="FillAndExpand"
+                    BackgroundColor="#FFF1820B"  
+                    TextColor="White"
+                    CornerRadius="20" 
+                    Padding="10"
+                    HeightRequest="45" 
+                    WidthRequest="150"
+                    Grid.Column="1" />
+
+            <!-- Botón de eliminar  -->
+            <Button Text="Eliminar Materia"
+                    Clicked="OnEliminarMateriaButtonClicked"
+                    IsEnabled="False" 
+                    x:Name="EliminarButton"
+                    HorizontalOptions="FillAndExpand"
+                    BackgroundColor="#F44336" 
+                    TextColor="White"
+                    CornerRadius="20" 
+                    Padding="10"
+                    HeightRequest="45" 
+                    WidthRequest="150"
+                    Grid.Column="2" />
+        </Grid>
+
+        <Label Grid.Row="6" Grid.Column="0" Grid.ColumnSpan="3" HeightRequest="30"/>
+
+        <!-- Lista de materias -->
+        <ListView x:Name="MateriasListView" ItemSelected="OnMateriaSelected" Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="3" SeparatorColor="#4CAF50" >
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame BackgroundColor="#2D3748" Padding="10" CornerRadius="10" Margin="5">
+                            <StackLayout>
+                                <Label Text="{Binding Nombre}" FontSize="Small"  TextColor="White"/>
+                               <Label FontSize="16" TextColor="LightGray">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="Parcial 1: " FontAttributes="Bold" />
+                                        <Span Text="{Binding Calificacion1, StringFormat='{0:F1}'}" />
+                                        <Span Text=", " />
+                                        <Span Text="Parcial 2: " FontAttributes="Bold" />
+                                        <Span Text="{Binding Calificacion2, StringFormat='{0:F1}'}" />
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+
+
+                            </StackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+
+</ContentPage>

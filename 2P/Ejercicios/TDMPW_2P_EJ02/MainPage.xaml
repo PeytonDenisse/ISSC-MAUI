@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_EJ02.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a race car number eight" />
+
+            <Label
+                Text="EJERCICIO 2"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="SEGUNDO PARCIAL"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
+
+            <HorizontalStackLayout
+                Spacing="10">
+
+                <Label
+                    Text="..."
+                    x:Name="txtSld"/>
+                <Slider
+                    Minimum="1"
+                    Maximum="100"
+                    Value="10"
+                    WidthRequest="200"
+                    x:Name="sldPrincipal"
+                    ThumbColor="red"
+                    MinimumTrackColor="Blue"
+                    MaximumTrackColor="Red"
+                    ValueChanged="onSldChange"
+                    BackgroundColor="Red"
+                    />
+
+            </HorizontalStackLayout>
+
+            <Frame CornerRadius="10"
+                IsClippedToBounds="True"
+                Padding="1"
+                >
+                <Slider
+                    Minimum="1"
+                    Maximum="360"
+                    BackgroundColor="Magenta"
+                    Value="1"
+                    WidthRequest="200"
+                    ThumbColor="Purple"
+                    MaximumTrackColor="Magenta"
+                    MinimumTrackColor="Purple"
+                    ValueChanged="onSldRotate"
+                    x:Name="sldRotate"
+                    />
+            </Frame>
+            <Label
+                Text="USO DE SLIDER Y CONTROLES"
+                x:Name="txtRotate"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"/>
+            
+            <HorizontalStackLayout
+                Spacing="10"
+                Margin="20">
+                
+
+                <Label
+                    Text="..."
+                    x:Name="txtSldF"/>
+                <Slider
+                    Minimum="1"
+                    Maximum="100"
+                    Value="10"
+                    WidthRequest="200"
+                    x:Name="sldF"
+                    ThumbColor="White"
+                    MinimumTrackColor="Yellow"
+                    MaximumTrackColor="Orange"
+                    ValueChanged="onSldChangeF"
+                    BackgroundColor="DimGray"
+                    />
+
+            </HorizontalStackLayout>
+                <Label
+                    Text="CAMBIO DE PROPIEDADES"
+                    x:Name="txtSldFP"/>
+
+            <Stepper
+                Minimum="0"
+                Maximum="10"
+                Increment="1"
+               ValueChanged="onStp"
+                x:Name="stpCantidad"
+                />
+                <Label
+                    x:Name="txtStp"
+                    Text="..."
+                    />
+
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

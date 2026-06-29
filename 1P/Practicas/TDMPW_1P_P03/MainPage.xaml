@@ -1,0 +1,331 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_1P_P03.MainPage">
+<!--Pagina de inicio -->
+   <ContentPage Title="Home" IconImageSource="casa.png">
+        <ScrollView>
+            <Grid >
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+            <BoxView Color="BlueViolet"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"/>
+
+
+            <Label Text=" Calculadora de Divisas"
+                     Grid.Row="0"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Large"
+                    FontAttributes="Bold"/>
+
+            <Label Text="Elige la opción que seas convertir"
+                     Grid.Row="1"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Medium"
+                   />
+
+            <Image Source="tipo_de_cambio.png"
+                    Grid.Row="2"
+                    Grid.RowSpan="2"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    HeightRequest="300"
+                    WidthRequest="300"/>
+
+            </Grid>
+        </ScrollView>
+   </ContentPage>
+
+<!--Pagina de dolar -->
+   <ContentPage Title="Dolar" IconImageSource="signo_de_dolar.png">
+        <ScrollView>
+            <Grid >
+             <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+            <BoxView Color="YellowGreen"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"/>
+            <BoxView Color="DarkSlateGray"
+                    Grid.Row="1"
+                    Grid.RowSpan="4"
+                    Grid.ColumnSpan="3"/>
+
+            <Label Text="D O L A R"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Header"
+                    FontAttributes="Bold"
+                    TextColor="DarkGreen"/>
+            
+            <Label Text="Convertir de pesos a dolar:"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Title"
+                    FontAttributes="Bold"/>
+
+            <Image Source="dolar.png"
+                    Grid.Row="1"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Grid.Column="0"
+                    Margin="10"
+                />
+            <Entry x:Name="Monto1"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Placeholder="Monto"
+                    Keyboard="Numeric"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Margin="10"
+                    WidthRequest="300"
+                    PlaceholderColor="White"
+                    BackgroundColor="Gray"
+                    HorizontalTextAlignment="Center"
+                    />
+
+            <Button Text="Convertir"
+                    Grid.Row="3"
+                    Grid.ColumnSpan="3"
+                    WidthRequest="200"
+                    HeightRequest="50"
+                    BackgroundColor="DarkGreen"
+                    TextColor="AliceBlue"
+                    FontAttributes="Bold"
+                    Clicked="ConvertirADolar"
+            
+                    />
+            <Label Text="Total en dolar:"
+                    x:Name="ResultadoDolar"
+                    Grid.Row="4"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"
+                    FontSize="Medium"/>
+            </Grid>
+        </ScrollView>
+   </ContentPage>
+
+
+<!--Pagina de euro -->
+   <ContentPage Title="Euro" IconImageSource="signo_del_euro.png">
+        <ScrollView>
+            <Grid >
+             <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+            <BoxView Color="Chocolate"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"/>
+            <BoxView Color="Peru"
+                    Grid.Row="1"
+                    Grid.RowSpan="4"
+                    Grid.ColumnSpan="3"/>
+
+            <Label Text="E U R O"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Header"
+                    FontAttributes="Bold"
+                    TextColor="DarkRed"/>
+            
+            <Label Text="Convertir de pesos a Euro:"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Title"
+                    FontAttributes="Bold"/>
+
+            <Image Source="euro.png"
+                    Grid.Row="1"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Grid.Column="0"
+                    Margin="10"
+                />
+            <Entry x:Name="Monto2"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Placeholder="Monto"
+                    Keyboard="Numeric"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Margin="10"
+                    WidthRequest="300"
+                    TextColor="AntiqueWhite"
+                    HorizontalTextAlignment="Center"
+                    PlaceholderColor="DarkSlateGray"
+                    BackgroundColor="SandyBrown"
+                    />
+
+            <Button Text="Convertir"
+                    Grid.Row="3"
+                    Grid.ColumnSpan="3"
+                    WidthRequest="200"
+                    HeightRequest="50"
+                    BackgroundColor="Sienna"
+                    TextColor="AliceBlue"
+                    FontAttributes="Bold"
+                     Clicked="ConvertirAEuro"
+            
+                    />
+            <Label Text="Total en euro:"
+                    x:Name="ResultadoEuro"
+                    Grid.Row="4"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"
+                    FontSize="Medium"/>
+            </Grid>
+        </ScrollView>
+   </ContentPage>
+
+
+<!--Pagina de libra -->
+    <ContentPage Title="Libra" IconImageSource="signo_de_libra.png">
+        <ScrollView>
+            <Grid >
+             <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+            <BoxView Color="DarkOrange"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"/>
+            <BoxView Color="Goldenrod"
+                    Grid.Row="1"
+                    Grid.RowSpan="4"
+                    Grid.ColumnSpan="3"/>
+
+            <Label Text="L I B R A"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Header"
+                    FontAttributes="Bold"
+                    TextColor="White"/>
+            
+            <Label Text="Convertir de pesos a Libra:"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Title"
+                    FontAttributes="Bold"/>
+
+            <Image Source="libra.png"
+                    Grid.Row="1"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Grid.Column="0"
+                    Margin="10"
+                />
+            <Entry x:Name="Monto3"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Placeholder="Monto"
+                    Keyboard="Numeric"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Margin="10"
+                    WidthRequest="300"
+                    PlaceholderColor="White"
+                    BackgroundColor="DarkGoldenrod"
+                    HorizontalTextAlignment="Center"
+                    />
+
+            <Button Text="Convertir"
+                    Grid.Row="3"
+                    Grid.ColumnSpan="3"
+                    WidthRequest="200"
+                    HeightRequest="50"
+                    BackgroundColor="Chocolate"
+                    TextColor="AliceBlue"
+                    FontAttributes="Bold"
+                    Clicked="ConvertirALibra"
+            
+                    />
+            <Label Text="Total en dolar:"
+                    x:Name="ResultadoLibra"
+                    Grid.Row="4"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"
+                    FontSize="Medium"/>
+            </Grid>
+        </ScrollView>
+   </ContentPage>
+
+</TabbedPage>

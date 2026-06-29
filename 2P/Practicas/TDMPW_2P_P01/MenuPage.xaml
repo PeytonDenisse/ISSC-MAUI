@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            xmlns:local="clr-namespace:TDMPW_2P_P01"
+            x:Class="TDMPW_2P_P01.MenuPage"
+            Title="MenuPage">
+    <TabbedPage.Children>
+        <local:MainPage Title="Tron" IconImageSource="inicio.png"/>
+        <local:PersonajePrincipal Title="Quorra" IconImageSource="tornillo.png"/>
+        <local:PersonajeSecundario Title="Clue 2.0" IconImageSource="tablero.png"/>
+    </TabbedPage.Children>
+</TabbedPage>

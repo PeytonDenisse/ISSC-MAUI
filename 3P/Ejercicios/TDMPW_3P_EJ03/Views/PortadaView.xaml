@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:TDMPW_3P_EJ03.ViewsModels"
+             x:Class="TDMPW_3P_EJ03.Views.PortadaView"
+             Title="PortadaView">
+
+    <!-- ViewModel Binding -->
+    <ContentPage.BindingContext>
+        <vm:PortadaViewModel/>
+    </ContentPage.BindingContext>
+
+    <!-- Background Binding -->
+    <ContentPage.Background>
+        <Binding Path="BackgroundBrush"/>
+    </ContentPage.Background>
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="25" 
+                             Padding="10, 20, 10, 20" 
+                             VerticalOptions="CenterAndExpand"
+                             HorizontalOptions="CenterAndExpand">
+
+            <!-- Header -->
+            <Label 
+                Text="Gestión de Tareas"
+                FontSize="32"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="White"
+                />
+
+            <!-- Botones de Acciones -->
+            <Grid ColumnDefinitions="*,*" HorizontalOptions="FillAndExpand" RowSpacing="15">
+                <Button
+                    Text="Actualizar Tareas"
+                    Command="{Binding LoadItemsCommand}"
+                    BackgroundColor="#007AFF"
+                    TextColor="White"
+                    Grid.Column="0"
+                    CornerRadius="8"
+                    Padding="10" />
+
+                <Button
+                    Text="Agregar Tarea"
+                    Command="{Binding AddItemCommand}"
+                    BackgroundColor="#FF28A746"
+                    TextColor="White"
+                    Grid.Column="1"
+                    CornerRadius="8"
+                    Padding="10" />
+            </Grid>
+
+            <!-- Botón para Cambiar Tema -->
+            <Button
+                Text="Cambiar Tema"
+                Command="{Binding GenerarFondoCommand}"
+                BackgroundColor="#FFC107"
+                TextColor="White"
+                CornerRadius="8"
+                Padding="10"
+                />
+
+            <!-- Lista de Tareas en Modo Oscuro -->
+            <CollectionView ItemsSource="{Binding Items}"
+                            SelectionMode="None"
+                            VerticalOptions="FillAndExpand"
+                            BackgroundColor="Transparent"
+                            Margin="0,20,0,0"> 
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Padding="15" Margin="10,15" CornerRadius="12" 
+                               BackgroundColor="#571E1E1E" 
+                               HasShadow="False"
+                               BorderColor="#00333333">
+                            <Grid ColumnDefinitions="4*, 1*" VerticalOptions="Center">
+                                <!-- Título de la Tarea -->
+                                <Label Text="{Binding Tittle}" 
+                                       FontSize="18" 
+                                       TextColor="#FFFFFF" 
+                                       FontAttributes="Bold"
+                                       VerticalOptions="Center" />
+
+                                <!-- Switch para Completar Tarea -->
+                                <Switch IsToggled="{Binding IsCompleted}" 
+                                        HorizontalOptions="End"
+                                        OnColor="#FF77B800" 
+                                        ThumbColor="White" />
+                            </Grid>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

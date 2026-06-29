@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_1P_EJ03.MainPage">
+<!-- un TabbePages me permite tener varios ContentPages dentro-->
+<ContentPage Title="inicio" IconImageSource="home.png">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label Text="Home screen" 
+            FontSize="Large" 
+            FontAttributes="Bold"
+            HorizontalOptions="Center" 
+            VerticalOptions="Center"/>
+
+            <!-- Imagen -->
+            <Image Source="dotnet_bot.png"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            HeightRequest="300"
+            WidthRequest="300"/>
+          
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+
+
+<!--pabtalla de configuraciones-->
+<ContentPage Title="Settings" IconImageSource="set.png">
+
+ <ScrollView>
+    <VerticalStackLayout>
+   
+    <Label Text="Settings screen" 
+        FontSize="Large" 
+        FontAttributes="Bold"
+        HorizontalOptions="Center" 
+        VerticalOptions="Center"/>
+
+       <!-- Imagen -->
+            <Image Source="dotnet_bot.png"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            HeightRequest="300"
+            WidthRequest="300"/>
+    </VerticalStackLayout>
+       </ScrollView>
+</ContentPage>
+
+
+<!--pabtalla de destacados-->
+<ContentPage Title="Favorites" IconImageSource="star.png">
+<ScrollView>
+    <VerticalStackLayout>
+    <Label Text="Favorites screen" 
+        FontSize="Large" 
+        FontAttributes="Bold"
+        HorizontalOptions="Center" 
+        VerticalOptions="Center"/>
+
+       <!-- Imagen -->
+            <Image Source="dotnet_bot.png"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            HeightRequest="300"
+            WidthRequest="300"/>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+</TabbedPage>

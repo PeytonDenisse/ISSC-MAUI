@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_3P_EX_78658.Views.SemestrePage">
+
+    <!-- Fondo con degradado  -->
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="1,1" EndPoint="0,0">
+            <GradientStop Color="#FF45045A" Offset="0.0" /> 
+            <GradientStop Color="#000000" Offset="1.0" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <StackLayout Padding="30" Spacing="20">
+
+        <!-- Título de la página -->
+        <Label Text="Semestre - Materias y Calificaciones"
+               HorizontalOptions="Center" 
+               FontSize="24"
+               FontFamily="RedHands"
+               TextColor="White" />
+
+        <!-- Lista de materias -->
+            <ListView x:Name="MateriasListView" 
+                ItemTapped="OnMateriaTapped" 
+                SeparatorVisibility="Default" 
+                BackgroundColor="Transparent"
+                ItemsSource="{Binding Materias}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Padding="10" Margin="0,5" BackgroundColor="#2F2F2F" BorderColor="#444" HasShadow="True" CornerRadius="10">
+                              <StackLayout>
+                                <Label Text="{Binding Nombre}" FontSize="Small"  TextColor="White"/>
+                               <Label FontSize="16" TextColor="LightGray">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="Parcial 1: " FontAttributes="Bold" />
+                                        <Span Text="{Binding Calificacion1, StringFormat='{0:F1}'}" />
+                                        <Span Text=", " />
+                                        <Span Text="Parcial 2: " FontAttributes="Bold" />
+                                        <Span Text="{Binding Calificacion2, StringFormat='{0:F1}'}" />
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+                            </StackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+
+        
+    </StackLayout>
+</ContentPage>

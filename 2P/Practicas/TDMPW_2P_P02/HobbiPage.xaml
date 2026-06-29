@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_P02.HobbiPage"
+             Title="HobbiPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20"
+                             >
+            <Frame CornerRadius="20"
+                   BorderColor="Magenta"
+                   HasShadow="False"
+                   Margin="20"
+                   HorizontalOptions="FillAndExpand"
+                   VerticalOptions="FillAndExpand">
+                <VerticalStackLayout Spacing="10"
+                                     VerticalOptions="Center"
+                                     HorizontalOptions="Center">
+                    <Label x:Name="NameLabel"
+                           Text="NOMBRE"
+                           FontSize="30"
+                           TextColor="White"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"/>
+                    <BoxView HeightRequest="2"    
+                             HorizontalOptions="Fill"
+                             Margin="20, 10, 20, 10"/>
+                    <Label Text="HOBBIES"
+                           FontSize="18"
+                           TextColor="White"
+                           HorizontalOptions="Start"
+                           VerticalOptions="Center"/>
+                    <HorizontalStackLayout>
+                        <Image Source="syp.jpg"
+                               HeightRequest="50"
+                               WidthRequest="50"
+                               
+                               HorizontalOptions="Start"
+                               VerticalOptions="Center">
+                            <Image.Clip>
+                                <EllipseGeometry Center="25,25"
+                                        RadiusX="25"
+                                        RadiusY="25"/>
+                            </Image.Clip>
+                        </Image>
+                        <Label Text="Series y Películas"
+                               FontSize="18"
+                               TextColor="White"
+                               VerticalOptions="Center"
+                               Margin="10,0,0,0"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout>
+                        <Image Source="cocinar.jpg"
+                               HeightRequest="50"
+                               WidthRequest="50"
+                             
+                               HorizontalOptions="Start"
+                               VerticalOptions="Center">
+                            <Image.Clip>
+                                <EllipseGeometry Center="25,25"
+                                        RadiusX="25"
+                                        RadiusY="25"/>
+                            </Image.Clip>
+                        </Image>
+                        <Label Text="Cocinar"
+                               FontSize="18"
+                               TextColor="White"
+                               VerticalOptions="Center"
+                               Margin="10,0,0,0"/>
+                    </HorizontalStackLayout>
+                    <HorizontalStackLayout>
+                        <Image Source="leer.jpg"
+                               HeightRequest="50"
+                               WidthRequest="50"
+                               HorizontalOptions="Start"
+                               VerticalOptions="Center">
+                            <Image.Clip>
+                                <EllipseGeometry Center="25,25"
+                                        RadiusX="25"
+                                        RadiusY="25"/>
+                            </Image.Clip>
+                        </Image>
+                        <Label Text="Leer"
+                               FontSize="18"
+                               TextColor="White"
+                               VerticalOptions="Center"
+                               Margin="10,0,0,0"/>
+                    </HorizontalStackLayout>
+                    <Label Text="Nivel"
+                           FontSize="18"
+                           TextColor="White"
+                           HorizontalOptions="Start"
+                           VerticalOptions="Center"/>
+                    <VerticalStackLayout>
+                        <HorizontalStackLayout>
+                            <Slider x:Name="Slider1"
+                                    Minimum="0"
+                                    Maximum="10"
+                                    ThumbColor="Orange"
+                                    MinimumTrackColor="Red"
+                                    MaximumTrackColor="LightGray"
+                                    Value="5"
+                                    WidthRequest="200"
+                                    VerticalOptions="Center"
+                                    ValueChanged="OnSliderValueChanged1"/>
+                            <Label x:Name="Slider1Label"
+                                   Text="5"
+                                   FontSize="18"
+                                   VerticalOptions="Center"/>
+                        </HorizontalStackLayout>
+                        <HorizontalStackLayout>
+                            <Slider x:Name="Slider2"
+                                    Minimum="0"
+                                    Maximum="10"
+                                    ThumbColor="Pink"
+                                    MinimumTrackColor="Purple"
+                                    MaximumTrackColor="LightGray"
+                                    Value="3"
+                                    WidthRequest="200"
+                                    VerticalOptions="Center"
+                                    ValueChanged="OnSliderValueChanged2"/>
+                            <Label x:Name="Slider2Label"
+                                   Text="3"
+                                   FontSize="18"
+                                   VerticalOptions="Center"/>
+                        </HorizontalStackLayout>
+                        <HorizontalStackLayout>
+                            <Slider x:Name="Slider3"
+                                    Minimum="0"
+                                    Maximum="10"
+                                    ThumbColor="Yellow"
+                                    MinimumTrackColor="Blue"
+                                    MaximumTrackColor="LightGray"
+                                    Value="7"
+                                    WidthRequest="200"
+                                    VerticalOptions="Center"
+                                    ValueChanged="OnSliderValueChanged3"/>
+                            <Label x:Name="Slider3Label"
+                                   Text="7"
+                                   FontSize="18"
+                                   VerticalOptions="Center"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Frame>
+            <Entry x:Name="NameEntry"
+                   Placeholder="Ingrese su nombre"
+                   PlaceholderColor="Gray"
+                   TextColor="Black"
+                   HorizontalOptions="FillAndExpand"
+                   Completed="OnEntryCompleted"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

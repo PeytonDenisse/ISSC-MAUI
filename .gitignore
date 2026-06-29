@@ -1,0 +1,81 @@
+﻿# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.njsproj
+*.sln.ide
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.assets.json
+.nuget/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.cache
+*.log
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# .NET MAUI / Xamarin
+*.apk
+*.aab
+*.ipa
+*.app
+*.xcarchive
+*.dSYM/
+*.keystore
+*.jks
+*.mobileprovision
+*.p12
+
+# Android / iOS generated files
+Resources/Raw/*.tmp
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Windows generated files
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.cer
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+.DS_Store
+Thumbs.db

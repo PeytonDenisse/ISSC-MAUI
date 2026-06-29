@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_EX_78658.MainPage">
+
+     <ScrollView>
+        <VerticalStackLayout>
+
+            <Grid ColumnSpacing="10" RowSpacing="10" Padding="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/> 
+                    <RowDefinition Height="Auto"/> 
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Banner superior -->
+                <Image Grid.Row="0" Grid.Column="0"
+                       Source="pool.png"
+                       Aspect="AspectFill"
+                       HeightRequest="200"/>
+
+                <!-- Botón de todos los cines  -->
+                <Button Grid.Row="1" Grid.Column="0"
+                        Text="Todos los cines"
+                        BackgroundColor="#FF12B7B4"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        WidthRequest="400"
+                        Margin="0, 10"/>
+            </Grid>
+
+            <!-- Grid 2-->
+            <Grid ColumnSpacing="10" RowSpacing="10" Padding="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/> 
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Películas  -->
+                <Image Grid.Row="0" Grid.Column="0" Source="lambo.jpg" Aspect="AspectFill" Grid.RowSpan="2" HorizontalOptions="Fill"/>
+                <Image Grid.Row="0" Grid.Column="1" Source="venom.jpg" Aspect="AspectFill" Grid.ColumnSpan="2"/>
+                <Image Grid.Row="1" Grid.Column="1" Source="ins.jpg" Aspect="AspectFill" Grid.ColumnSpan="2"/>
+            </Grid>
+
+            <!-- Grid 3-->
+            <Grid ColumnSpacing="10" RowSpacing="10" Padding="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!--películas -->
+                <Image Grid.Row="0" Grid.Column="0" Source="marte.jpg" Aspect="AspectFill"/>
+                <Image Grid.Row="0" Grid.Column="1" Source="lion.jpg" Aspect="AspectFill"/>
+                <Image Grid.Row="0" Grid.Column="2" Source="sws.jpg" Aspect="AspectFill"/>
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,327 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_1P_EX_78658.MainPage">
+<!--Bienvenida-->
+    <ContentPage Title="Bienvenida" IconImageSource="home.png">
+        <ScrollView>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="100"/>
+                    <RowDefinition Height="100 "/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                   
+                </Grid.ColumnDefinitions>
+
+                  <BoxView Color="BlueViolet"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"/>
+
+                 <Label Text=" Calculadora de Potencia"
+                     Grid.Row="0"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Large"
+                    FontFamily="SUSE"
+                    FontAttributes="Bold"/>
+
+                 <Label Text="Elige la opción que necesita"
+                     Grid.Row="1"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Medium"
+                    FontFamily="SUSE"
+
+                   />
+
+                
+            <Image Source="mapache1.png"
+                    Grid.Row="1"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    HeightRequest="200"
+                    WidthRequest="200"
+                    Margin="5"
+            >
+             
+                <Image.Clip>
+                    <EllipseGeometry Center="100,100"
+                    RadiusX="100"
+                    RadiusY="100"/>
+                </Image.Clip>
+            </Image>
+            
+             <Image Source="mapache5.png"
+                    Grid.Row="1"
+                    Grid.RowSpan="2"
+                    Grid.Column="1"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    HeightRequest="200"
+                    WidthRequest="200"
+                    Margin="5"
+            >
+             
+                <Image.Clip>
+                    <EllipseGeometry Center="100,100"
+                    RadiusX="100"
+                    RadiusY="100"/>
+                </Image.Clip>
+            </Image>
+
+                
+            </Grid>
+        </ScrollView>
+    </ContentPage>
+
+<!--Watts-->
+    <ContentPage Title="Watts" IconImageSource="star.png">
+        <ScrollView>
+            <Grid>
+               <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                
+            <BoxView Color="Indigo"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"/>
+       
+
+            <Label Text="Voltios"
+                    FontFamily="SUSE"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Header"
+                    FontAttributes="Bold"
+                    TextColor="White"/>
+            
+            <Label Text="Convertir vatios a watts:"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Title"
+                    FontAttributes="Bold"
+                    FontFamily="SUSE"
+                    />
+
+            <Image Source="mapache2.png"
+                    Grid.Row="1"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Grid.Column="0"
+                    Margin="10"
+                />
+
+              <Image Source="mapache2.png"
+                    Grid.Row="3"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Grid.Column="0"
+                    Margin="80"
+                />
+
+
+            <Entry x:Name="Amperios1"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Placeholder="Ingrese amperios"
+                    Keyboard="Numeric"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Margin="10"
+                    WidthRequest="300"
+                    PlaceholderColor="White"
+                    BackgroundColor="Gray"
+                    HorizontalTextAlignment="Center"
+                    />
+                    
+             <Entry x:Name="voltios1"
+                    Grid.Row="3"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Placeholder="Ingrese voltios"
+                    Keyboard="Numeric"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Margin="10"
+                    WidthRequest="300"
+                    PlaceholderColor="White"
+                    BackgroundColor="Gray"
+                    HorizontalTextAlignment="Center"
+                    />
+
+            <Button Text="Convertir"
+                    Grid.Row="3"
+                    WidthRequest="100"
+                    HeightRequest="50"
+                    BackgroundColor="Gold"
+                    TextColor="Black"
+                    FontAttributes="Bold"
+                    Clicked="CalcularWatts"/>
+                    
+
+            <Label Text="Total en watts:"
+                    x:Name="ResultadoWatts"
+                    Grid.Row="4"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"
+                    FontSize="Medium"
+                    FontFamily="SUSE"
+                    />
+
+
+            </Grid>
+        </ScrollView>
+    </ContentPage>
+
+<!--Watts potencia-->
+
+    <ContentPage Title="Watts potencia" IconImageSource="set.png">
+         <ScrollView>
+            <Grid>
+               <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                
+            <BoxView Color="Indigo"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"/>
+       
+
+            <Label Text="Watts"
+                    Grid.Row="0"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Header"
+                    FontAttributes="Bold"
+                    TextColor="White"
+                    FontFamily="SUSE"
+                    />
+            
+            <Label Text="Convertir potencia:"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    FontSize="Title"
+                    FontAttributes="Bold"
+                    FontFamily="SUSE"
+                    />
+
+            <Image Source="mapache3.png"
+                    Grid.Row="1"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Grid.Column="0"
+                    Margin="10"
+                />
+
+              <Image Source="mapache4.png"
+                    Grid.Row="3"
+                    Grid.RowSpan="2"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Grid.Column="0"
+                    Margin="80"
+                />
+
+
+            <Entry x:Name="jouls"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Placeholder="Ingrese joules"
+                    Keyboard="Numeric"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Margin="10"
+                    WidthRequest="300"
+                    PlaceholderColor="White"
+                    BackgroundColor="Gray"
+                    HorizontalTextAlignment="Center"
+                    />
+                    
+             <Entry x:Name="tiempo"
+                    Grid.Row="3"
+                    Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Placeholder="Ingrese tiempo"
+                    Keyboard="Numeric"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    Margin="10"
+                    WidthRequest="300"
+                    PlaceholderColor="White"
+                    BackgroundColor="Gray"
+                    HorizontalTextAlignment="Center"
+                    />
+
+            <Button Text="Convertir"
+                    Grid.Row="3"
+                    WidthRequest="100"
+                    HeightRequest="50"
+                    BackgroundColor="Gold"
+                    TextColor="Black"
+                    FontAttributes="Bold"
+                    Clicked="CalcularPotencia"
+                    />
+            <Label Text="Total en watts:"
+                    x:Name="Resultado"
+                    Grid.Row="4"
+                    Grid.ColumnSpan="3"
+                    HorizontalOptions="Center"
+                    FontAttributes="Bold"
+                    FontSize="Medium"
+                    FontFamily="SUSE"
+                    />
+
+
+            </Grid>
+        </ScrollView>
+        
+    </ContentPage>
+
+</TabbedPage>

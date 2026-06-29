@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_P02.MainPage">
+
+    <ScrollView>
+         <VerticalStackLayout Padding="20"
+                        >
+
+        <Frame CornerRadius="20"
+               BorderColor="Magenta"
+               HasShadow="False"
+               Margin="20"
+               HorizontalOptions="FillAndExpand"
+               VerticalOptions="FillAndExpand">
+
+            <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                
+                 <Image
+                    Source="perfil.jpg"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    HeightRequest="300"
+                    WidthRequest="300"
+                    Margin="50"
+            >
+                <Image.Clip>
+                    <EllipseGeometry Center="150,150"
+                    RadiusX="150"
+                    RadiusY="150"/>
+                </Image.Clip>
+            </Image>
+                <BoxView HeightRequest="2"
+                         BackgroundColor="DarkBlue"
+                         HorizontalOptions="Fill"
+                         VerticalOptions="Center"
+                         Margin="20, 10, 20, 10" />
+
+                <Label Text="HOBBIES"
+                       FontSize="20"
+                       TextColor="White"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Margin="0,0,0,20"/>
+
+            </VerticalStackLayout>
+        </Frame>
+    </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

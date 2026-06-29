@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TDMPW_2P_EX_78658.AlimentosPage"
+             Title="AlimentosPage">
+     
+     <ScrollView>
+        <StackLayout Padding="20">
+           
+            <Grid ColumnSpacing="15" RowSpacing="15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Frame Grid.Column="0" Padding="10" HasShadow="True" CornerRadius="10" HeightRequest="100" WidthRequest="100">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="palo.png" Aspect="AspectFill" HeightRequest="50" WidthRequest="50"  />
+                        <Label Text="Palomitas" FontAttributes="Bold" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Column="1" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="100">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="nachos.png" Aspect="AspectFill" HeightRequest="50" WidthRequest="50"/>
+                        <Label Text="Nachos" FontAttributes="Bold" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Column="2" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="100">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="soda.png" Aspect="AspectFill" HeightRequest="50" WidthRequest="50"/>
+                        <Label Text="Refresco" FontAttributes="Bold" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Column="3" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="100">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="hotdogs.png" Aspect="AspectFill" HeightRequest="50" WidthRequest="50"/>
+                        <Label Text="Hot Dog" FontAttributes="Bold" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+  
+            <Grid Margin="0,20,0,0" ColumnSpacing="15" RowSpacing="15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Título -->
+                <Label Grid.Row="0" Grid.ColumnSpan="3" Text="Mas Productos" FontAttributes="Bold" FontSize="Large" HorizontalOptions="Center" Margin="0,0,0,10"/>
+
+          
+                <Frame Grid.Row="1" Grid.Column="0" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="200">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="icescream.png" Aspect="AspectFill" HeightRequest="80" WidthRequest="80"/>
+                        <Label Text="Paleta de Helado" FontAttributes="Bold" HorizontalOptions="Center"/>
+                        <Label Text="$40 MXN" FontSize="Small" TextColor="Gray" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="1" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="200">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="candy.png" Aspect="AspectFill" HeightRequest="80" WidthRequest="80"/>
+                        <Label Text="Dulces" FontAttributes="Bold" HorizontalOptions="Center"/>
+                        <Label Text="$35 MXN" FontSize="Small" TextColor="Gray" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="2" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="200">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="chips.png" Aspect="AspectFill" HeightRequest="80" WidthRequest="80"/>
+                        <Label Text="Nachos" FontAttributes="Bold" HorizontalOptions="Center"/>
+                        <Label Text="$25 MXN" FontSize="Small" TextColor="Gray" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+            <Grid Margin="0,20,0,0" ColumnSpacing="15" RowSpacing="15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <!-- MAXICOMBOD  -->
+                <Label Grid.Row="0" Grid.ColumnSpan="3" Text="Maxicombos" FontAttributes="Bold" FontSize="Large" HorizontalOptions="Center" Margin="0,0,0,10"/>
+                <!-- PRODUCTOS -->
+                <Frame Grid.Row="1" Grid.Column="0" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="200">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="burguer.png" Aspect="AspectFill" HeightRequest="80" WidthRequest="80"/>
+                        <Label Text="Hamburguesa" FontAttributes="Bold" HorizontalOptions="Center"/>
+                        <Label Text="$80 MXN" FontSize="Small" TextColor="Gray" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="1" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="200">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="pop1.png" Aspect="AspectFill" HeightRequest="80" WidthRequest="80"/>
+                        <Label Text="Maxicombo" FontAttributes="Bold" HorizontalOptions="Center"/>
+                        <Label Text="$120 MXN" FontSize="Small" TextColor="Gray" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="2" Padding="10" HasShadow="True" CornerRadius="10"  HeightRequest="200">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="crepa.png" Aspect="AspectFill" HeightRequest="80" WidthRequest="80"/>
+                        <Label Text="Crepa" FontAttributes="Bold" HorizontalOptions="Center"/>
+                        <Label Text="$25 MXN" FontSize="Small" TextColor="Gray" HorizontalOptions="Center"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
